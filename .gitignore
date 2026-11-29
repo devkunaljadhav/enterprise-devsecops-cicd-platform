@@ -1,0 +1,14 @@
+# Secrets and local credentials
+secret.txt
+*.kubeconfig
+.kube/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan
+
+# Jenkins and build artifacts
+trivyfs.txt
+trivyimage.txt
